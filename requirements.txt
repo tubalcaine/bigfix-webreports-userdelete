@@ -1,0 +1,8 @@
+# Database drivers
+ibm-db>=3.2.0        # IBM DB2 driver for Linux
+pyodbc>=5.0.0        # SQL Server/ODBC driver
+
+# GUI (built-in with Python, no install needed for tkinter)
+# tkinter is included with Python standard library
+
+# Note: Configuration uses JSON (built-in with Python, no install needed)

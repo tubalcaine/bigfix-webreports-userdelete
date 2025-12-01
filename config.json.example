@@ -1,0 +1,16 @@
+{
+  "db2": {
+    "database": "BESREPOR",
+    "hostname": "localhost",
+    "port": "50000",
+    "username": "your_db2_username",
+    "password": "your_db2_password"
+  },
+  "mssql": {
+    "driver": "ODBC Driver 17 for SQL Server",
+    "server": "localhost",
+    "database": "BESReporting",
+    "username": "your_mssql_username",
+    "password": "your_mssql_password"
+  }
+}
